@@ -10,7 +10,7 @@
 
 ---
 
-## 📸 Overview & Highlights
+##  Overview & Highlights
 
 - **Aeronautical Fidelity**: Authentic flying-wing planform with sweep angles, serrated trailing edges, elevons, split-drag rudder surfaces, conformal radar absorbing materials (RAM) and animated rotary weapon launcher.
 - **Dynamic Flight Physics Engine**: Lift, drag, angle-of-attack (AoA), induced drag curves, transonic Mach calculations, stall dynamics, ground effect and fly-by-wire stability augmentation.

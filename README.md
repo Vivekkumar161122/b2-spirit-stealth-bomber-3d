@@ -22,7 +22,7 @@
 
 ---
 
-## 🎮 Flight Controls & Hotkeys
+##  Flight Controls & Hotkeys
 
 | Key / Control | Function | Description |
 | :--- | :--- | :--- |

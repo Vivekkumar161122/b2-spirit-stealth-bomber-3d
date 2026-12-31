@@ -1,4 +1,4 @@
-# ✈️ B-2 Spirit Stealth Bomber — 3D Interactive Simulation & Showcase
+#  B-2 Spirit Stealth Bomber — 3D Interactive Simulation & Showcase
 
 [![Three.js](https://img.shields.io/badge/Three.js-r170-black?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.0-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
